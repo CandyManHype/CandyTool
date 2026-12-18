@@ -6,9 +6,11 @@
 
 CandyTool puts frame times, temperatures, clock speeds and power draw over your game. Compare two runs of the same scene, then save the settings that suit that game. The overlay, fan controls and GPU tools work together, and you decide which ones to use.
 
-**[Download CandyTool for Windows](https://github.com/CandyManHype/CandyTool/releases/latest/download/CandyTool-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyTool/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTool%5D%20)**
+**[Download CandyTool for Windows](https://github.com/CandyManHype/CandyTool/releases/latest/download/CandyTool-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyTool/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTool%5D%20)**
 
 ![The Tiles overlay on dark, bright and colourful backgrounds with sample CPU, GPU and FPS readings](docs/overlay.png)
+
+*Screenshots show example configurations. For the current version, see [Releases](https://github.com/CandyManHype/CandyTool/releases/latest).*
 
 *The same overlay on three backgrounds. All readings here are simulated.*
 
@@ -40,21 +42,21 @@ CandyTool puts frame times, temperatures, clock speeds and power draw over your 
 
 ## What stays active?
 
-Use **Overlay on/off** in the tray or assign a shortcut in Settings. Hiding the overlay stops drawing it. Sensors, hotkeys and enabled fan or lighting controls can continue. If you have enabled GPU tuning at sign-in, its separate task can also run. CandySuite can stay closed.
+Use **Overlay on/off** in the tray or assign a shortcut in Settings. Hiding the overlay stops drawing it. Sensors, hotkeys and enabled fan or lighting controls can continue. If you have enabled GPU tuning at sign-in, its separate task can also run. CandyHub can stay closed.
 
 ## Installation and licensing
 
-Run **CandyTool-Setup.exe** and open CandyTool from the Windows Start menu. You can install CandyTool on its own or through [CandySuite](https://github.com/CandyManHype/CandySuite). English is the default. You can switch to German in **Settings**.
+Run **CandyTool-Setup.exe** and open CandyTool from the Windows Start menu. You can install CandyTool on its own or through [CandyHub](https://github.com/CandyManHype/CandyHub). English is the default. You can switch to German in **Settings**.
 
 - **Individual key** – Activate it in the app it belongs to. Existing individual keys still work.
-- **Suite key** – Open **Manage licence** in CandySuite, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
+- **CandyHub key** – Open **Manage licence** in CandyHub, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
 - **Need a key?** Use the request option in the app’s activation window. Share your PC ID privately. Downloading the installer again on the same PC does not require another key.
 
 Choose **Check for updates** below the logo to check GitHub. The app verifies the signature on the release information and checks the downloaded file against its checksum.
 
 ## What would you change?
 
-**[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTool%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandySuite/issues)
+**[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTool%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandyHub/issues)
 
 Which game, GPU and overlay layout were you using? Tell us when the issue appeared and whether hiding the overlay changed it. Please include the app version.
 
@@ -62,4 +64,4 @@ Which game, GPU and overlay layout were you using? Tell us when the issue appear
 
 ---
 
-[CandySuite](https://github.com/CandyManHype/CandySuite)  ·  [CandyTweak](https://github.com/CandyManHype/CandyTweaks)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing)
+[CandyHub](https://github.com/CandyManHype/CandyHub)  ·  [CandyTweak](https://github.com/CandyManHype/CandyTweaks)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing)
