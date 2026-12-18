@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CandyTool · Feedback
+    url: https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTool%5D%20
+    about: Öffentliches Feedback mit KI-Auswertung. Keine Schlüssel oder persönlichen Daten eingeben.
